@@ -1,0 +1,23 @@
+DOCUMENT NAME: How to check whether your own account is DCS-protected
+AUTHORITY TIER: 1 - Official RBNZ guidance on the process. This is the standard referral for all product level questions.
+PUBLISHER: Reserve Bank of New Zealand, Te Putea Matua
+SOURCE URL: https://www.rbnz.govt.nz/dcs/what-the-dcs-covers
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+How do I check if my account is covered. Where do I find out. Is my specific account protected. How can I be sure.
+
+ANSWER
+There are three steps, and the third one is the definitive answer.
+
+Step one. Check that your institution appears on the Reserve Bank's register of deposit takers that offer DCS-protected deposits. That register is at rbnz.govt.nz, under regulation and supervision, registers of entities we regulate.
+
+Step two. Go to your institution's own website. Every licensed deposit taker is legally required to publish a list of the products of theirs that are DCS-protected. Most publish this on a page called Depositor Compensation Scheme.
+
+Step three. If you are still unsure, ask your deposit taker directly. The Reserve Bank's own guidance is to speak with your deposit taker if you are unsure whether your money is protected.
+
+WHY THE INSTITUTION IS THE RIGHT SOURCE
+Product names and structures differ between institutions. The same sounding product can be structured differently at two banks. Only the institution knows how its own products are constituted, and it has a legal obligation to publish that list accurately.
+
+LIMITS ON WHAT CAN BE SAID
+Always walk the person through these three steps rather than attempting the answer yourself. Do not guess based on a product name. Do not rely on general knowledge about how similar products usually work.

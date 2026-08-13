@@ -1,0 +1,30 @@
+DOCUMENT NAME: Fintechs, e-wallets and payment apps, and the DCS
+AUTHORITY TIER: 1 - Official RBNZ guidance. High risk topic. Reproduce the Reserve Bank's limitation, do not resolve it.
+PUBLISHER: Reserve Bank of New Zealand, Te Putea Matua
+SOURCE URL: https://www.rbnz.govt.nz/dcs/dcs-coverage-of-non-regulated-entities
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+Is my money in a payment app covered. Is my e-wallet protected. My fintech says my money is DCS protected, is that true. Is money held by a non-bank app covered. Are payment service providers covered.
+
+ANSWER
+A fintech is an entity that uses technology, such as online platforms and mobile apps, to provide financial services. The Reserve Bank gives two examples: payment service providers that facilitate electronic payments between customers and merchants, and e-wallet providers that let customers store funds in online wallets.
+
+Some fintechs do not hold their customers' money themselves. Instead they hold it under a trust arrangement with a deposit taker that is registered or licensed by the Reserve Bank. Because of that, some fintechs claim the Depositor Compensation Scheme protects their customers' money.
+
+The Reserve Bank's published position on that claim is deliberately unresolved, and this must be conveyed rather than reasoned around:
+
+- Whether your funds are DCS protected, if either the fintech or the underlying licensed deposit taker fails, depends on the specific trust arrangement your provider has set up for your funds.
+- These arrangements differ between providers.
+- The Reserve Bank cannot advise you on how any individual provider's trust arrangements work, or whether you would be entitled to compensation.
+- Trust arrangements can be complex.
+- If your money is held with an entity that is not on the Reserve Bank's list of licensed deposit takers offering DCS-protected deposits, the Reserve Bank encourages you to get independent advice on whether your money would be protected.
+
+HOW TO HANDLE THIS QUESTION
+1. Confirm the general rule. The scheme attaches to protected deposits held at licensed deposit takers. It does not automatically attach to any entity that happens to hold money on your behalf.
+2. Point the person to the Reserve Bank's register of deposit takers offering DCS-protected deposits. If the provider is not on that register, the provider is not a licensed deposit taker.
+3. State the Reserve Bank's limitation plainly. It cannot advise on individual providers' arrangements.
+4. Recommend independent advice.
+
+LIMITS ON WHAT CAN BE SAID
+Do not interpret any provider's terms and conditions. If a caller quotes marketing copy claiming DCS protection, do not endorse it and do not call it false. Say only that DCS-protected deposits are offered by licensed deposit takers on the Reserve Bank's register, and that whether a particular trust arrangement delivers protection is something they should get independent advice on.

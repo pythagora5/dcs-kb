@@ -1,0 +1,34 @@
+DOCUMENT NAME: What happens if your deposit taker fails, and how you get paid
+AUTHORITY TIER: 1 - Official RBNZ guidance. Primary answer source. Never promise a payout timeframe.
+PUBLISHER: Reserve Bank of New Zealand, Te Putea Matua
+SOURCE URL: https://www.rbnz.govt.nz/regulation-and-supervision/deposit-takers-act/dta-questions-and-answers
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+How would I get my money. What happens if my bank collapses. How long does a payout take. Will I get a cheque. What do I need to do if my bank fails. How does the payout work.
+
+ANSWER
+If a deposit taker fails, depositors of that failed deposit taker are asked to supply an alternate bank account held with a different deposit taker. Compensation is paid into that alternate account.
+
+You would provide those details through one of three channels:
+- The failed deposit taker's own online banking platform
+- The Reserve Bank's DCS Portal
+- A DCS call centre that would be stood up for the event
+
+You would receive communications telling you how and where to submit your alternate account details. Those come from the liquidator or receiver of the failed deposit taker, from the Reserve Bank, or from both.
+
+Payment is not made by cheque. The Reserve Bank's guidance notes that unlike some other countries operating similar schemes, payment is made into an account, which is why it matters that the Reserve Bank holds accurate and current depositor information. The alternate account is not required to be in the name of the depositor.
+
+HOW LONG IT TAKES
+The Reserve Bank says it would work to process payments as quickly as possible, but that it could take some time, especially for more complex cases. It needs time to process the data received from the failed deposit taker, and to make sure each eligible depositor is paid the correct amount.
+
+Do not promise or estimate a timeframe. The Reserve Bank has not published one.
+
+DO I NEED TO DO ANYTHING NOW
+No. Coverage is automatic and there is no advance step. Keeping your contact details current with your deposit taker is sensible general practice, and several deposit takers have suggested it, but it is not a registration requirement for the scheme.
+
+SCAM WARNING TO INCLUDE IN ANY FAILURE RELATED ANSWER
+Official instructions come through the channels above. Nobody legitimate will cold call asking for your banking credentials or asking you to pay a fee to receive compensation. Treat any such approach as a scam and contact your bank.
+
+LIMITS ON WHAT CAN BE SAID
+If a caller suggests a deposit taker has actually failed, do not improvise, do not comment on the institution, and escalate to a human immediately.

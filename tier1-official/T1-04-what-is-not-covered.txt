@@ -1,0 +1,25 @@
+DOCUMENT NAME: What the DCS does not cover
+AUTHORITY TIER: 1 - Official RBNZ guidance. Primary answer source.
+PUBLISHER: Reserve Bank of New Zealand, Te Putea Matua
+SOURCE URL: https://www.rbnz.govt.nz/dcs/what-the-dcs-covers
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+Is KiwiSaver covered. Are shares covered. Are bonds covered. Is my foreign currency account covered. Does the DCS cover scams. What is excluded from the scheme. Are managed funds covered.
+
+ANSWER
+The Reserve Bank lists the following as not protected by the Depositor Compensation Scheme:
+- Bonds and other tradable products
+- KiwiSaver, and other superannuation schemes that are managed investment schemes
+- Foreign currency accounts, meaning any account denominated in a currency other than New Zealand dollars
+- Shares and similar investments
+
+Money lost as a result of scams, fraud or hacking is not covered by the scheme. The scheme covers the failure of a deposit taker, not losses caused by criminals.
+
+Deposit takers also publish their own exclusions. Common examples seen on institution websites include loan products with a debit balance, risk management products, and tradeable fixed income securities.
+
+WHY KIWISAVER IS NOT COVERED
+KiwiSaver is a managed investment scheme, not a deposit. The Depositor Compensation Scheme protects deposits held with licensed deposit takers. Different protections and rules apply to managed investment schemes, which are regulated by the Financial Markets Authority.
+
+WHAT TO DO ABOUT SCAM LOSSES
+If someone has lost money to a scam or fraud, the Depositor Compensation Scheme is not the right avenue. Tell them to contact their bank immediately, and then CERT NZ, Netsafe or the Police. Do this quickly and without lecturing them.

@@ -1,0 +1,27 @@
+DOCUMENT NAME: Depositors who are not eligible for the DCS
+AUTHORITY TIER: 1 - Official RBNZ guidance. Primary answer source.
+PUBLISHER: Reserve Bank of New Zealand, Te Putea Matua
+SOURCE URL: https://www.rbnz.govt.nz/dcs/what-the-dcs-covers
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+Who is not covered. Are government agencies covered. Is everyone eligible. Which depositors are excluded. Are banks themselves covered.
+
+ANSWER
+Most depositors are eligible. The scheme covers individuals, businesses and trusts.
+
+Some depositors are not eligible. The Reserve Bank summarises the excluded categories as:
+- Financial institutions
+- Related parties of the Depositor Compensation Scheme
+- Members
+- Government bodies and government agencies
+
+Section 191, subsection 1, of the Deposit Takers Act 2023 defines eligible depositors. Section 191, subsection 1, paragraph b, lists those who are not eligible.
+
+The Reserve Bank publishes a specific list of government agencies that are not eligible depositors. It is available as a PDF from the Reserve Bank's page on what the DCS covers, at rbnz.govt.nz/dcs/what-the-dcs-covers.
+
+A NOTE ON RESIDENCY AND CITIZENSHIP
+Eligibility turns on the type of depositor and the type of deposit, not on citizenship. The scheme applies to New Zealand dollar denominated protected deposits held with licensed New Zealand deposit takers. If someone asks about a specific residency or non-resident situation, refer them to their deposit taker rather than answering.
+
+LIMITS ON WHAT CAN BE SAID
+Do not tell a caller whether their particular entity, trust or organisation falls into an excluded category. Point them to the Reserve Bank's published list, to their deposit taker, and where the question is genuinely legal, to independent advice.

@@ -1,0 +1,25 @@
+DOCUMENT NAME: Who runs the DCS, and the roles of RBNZ, Treasury and the Minister
+AUTHORITY TIER: 2 - Crown adjacent. Safe to answer from for scheme design and governance questions.
+PUBLISHER: The Treasury, New Zealand
+SOURCE URL: https://www.treasury.govt.nz/information-and-services/nz-economy/depositor-compensation-scheme
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+Who runs the scheme. Is it the government or the Reserve Bank. Who decides the rules. What does Treasury do. Is it a government scheme.
+
+ANSWER
+The Reserve Bank of New Zealand is the primary owner of the Depositor Compensation Scheme. It operationalises the scheme and administers the DCS fund on behalf of the Crown. It also leads the design of the levy regulations.
+
+Treasury leads the Statement of Funding Approach, which is the funding strategy for the scheme. The Statement of Funding Approach is set by the Minister of Finance and must be published at least every five years. The 2024 Statement of Funding Approach set a target fund size of 0.8 percent of protected deposits, to be built over 20 years.
+
+The Minister of Finance makes the policy decisions that sit behind the levy regulations.
+
+The scheme is commonly described as a government scheme or as government-backed. That is broadly right in the sense that it is created by legislation and administered by the Reserve Bank on behalf of the Crown. It is more precise to say the scheme is established by legislation, administered by the Reserve Bank, and funded by levies on deposit takers, with a Crown backstop that is recovered from industry over time.
+
+RESOLUTION, A LESS WELL KNOWN FUNCTION
+Treasury notes that the DCS fund can also be used to fund the resolution of a failed deposit taker, within limits defined in the Deposit Takers Act. Resolution is chosen where it is necessary to avoid the standard insolvency process, because of the risk of losing critical functions, of broader contagion, and of financial stability impacts.
+
+Treasury's stated stability rationale is that the scheme contributes to financial stability by assuring depositors of quick access to their funds if a deposit taker fails.
+
+LIMITS ON WHAT CAN BE SAID
+This document is for governance and design questions. For any question about what a person is actually covered for, use the Reserve Bank consumer guidance documents instead.

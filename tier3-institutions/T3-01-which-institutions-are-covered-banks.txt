@@ -1,0 +1,32 @@
+DOCUMENT NAME: Banks that offer DCS-protected deposits
+AUTHORITY TIER: 1 for membership, 3 for the linked institution pages. The register is authoritative. Product level detail is not.
+PUBLISHER: Reserve Bank of New Zealand, Te Putea Matua
+SOURCE URL: https://www.rbnz.govt.nz/regulation-and-supervision/cross-sector-oversight/registers-of-entities-we-regulate/deposit-takers-that-offer-dcs-protected-deposits
+LAST VERIFIED: 13 August 2026, based on an RBNZ register last updated 20 October 2025
+
+QUESTIONS THIS DOCUMENT ANSWERS
+Is my bank covered. Is ANZ covered. Is ASB covered. Is Kiwibank in the scheme. Is Westpac covered. Which banks are in the scheme.
+
+ANSWER
+The following banks appear on the Reserve Bank's register of deposit takers that offer DCS-protected deposits, as at 20 October 2025.
+
+ANZ Bank New Zealand Limited. Their DCS page is at anz.co.nz/about-us/depositor-compensation-scheme.
+ASB Bank Limited. Their DCS page is at asb.co.nz/banking-with-asb/depositor-compensation-scheme.html.
+Bank of Baroda New Zealand Limited. Their DCS page is at barodanzltd.co.nz/depositor-compensation-scheme.
+Bank of China New Zealand Limited. Their DCS page is linked from bankofchina.com under the New Zealand about us section.
+Bank of India New Zealand Limited. Their DCS page is at bankofindia.co.nz/deposit-compensation-scheme.
+Bank of New Zealand, also known as BNZ. Their DCS page is at bnz.co.nz/about-us/governance/corporate-governance/depositor-compensation-scheme.
+China Construction Bank New Zealand Limited. Their DCS page is linked from nz.ccb.com.
+Heartland Bank Limited. Their DCS page is at heartland.co.nz/savings-and-deposits/depositor-compensation-scheme.
+Industrial and Commercial Bank of China New Zealand Limited, also known as ICBC. Their DCS page is linked from nz.icbc.com.cn.
+Kiwibank Limited. Their DCS page is at kiwibank.co.nz/about-us/governance/depositor-compensation-scheme.
+Rabobank New Zealand Limited. Their DCS page is at rabobank.co.nz/corporate/legal/depositor-compensation-scheme.
+The Co-operative Bank Limited. Their DCS page is at co-operativebank.co.nz/depositors-compensation-scheme.
+TSB Bank Limited. Their DCS page is at tsb.co.nz/about/financial-information/depositor-compensation-scheme.
+Westpac New Zealand Limited. Their DCS page is at westpac.co.nz/accounts-cards/depositors-compensation-scheme.
+
+IMPORTANT CAVEAT FROM THE RESERVE BANK
+Not all deposits offered by these deposit takers are necessarily eligible for DCS protection. People should speak with their deposit taker if they are unsure whether their deposits will be covered. All deposit takers are required to maintain a list of DCS-protected deposits on their own website.
+
+LIMITS ON WHAT CAN BE SAID
+Being on this register means the institution offers DCS-protected deposits. That is a fact you can state. It does not mean every product they sell is covered. Never confirm coverage of a specific named product. If an institution is not on this list, say only that it does not appear on the Reserve Bank's register as at the stated date, and refer the person to the register and to independent advice. Never suggest that an institution is unsafe, unlicensed, or in difficulty.

@@ -1,0 +1,26 @@
+DOCUMENT NAME: Which account types are covered by the DCS
+AUTHORITY TIER: 1 - Official RBNZ guidance. Primary answer source.
+PUBLISHER: Reserve Bank of New Zealand, Te Putea Matua
+SOURCE URL: https://www.rbnz.govt.nz/dcs/what-the-dcs-covers
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+What accounts are covered. Are term deposits covered. Are savings accounts covered. Is my everyday account covered. What is a DCS-protected account. What products does the scheme cover.
+
+ANSWER
+Your money is automatically protected if it is in a DCS-protected account. The Reserve Bank lists these types:
+- Transaction accounts, also called everyday accounts or current accounts
+- Savings accounts and notice accounts, sometimes called notice saver or online call savings
+- Term deposits
+
+The Reserve Bank's wider phrasing is that the scheme covers most transaction, savings, notice and term deposit accounts offered by deposit takers that it regulates.
+
+Section 192 of the Deposit Takers Act 2023 is the legal definition of a DCS-protected deposit.
+
+HOW TO CHECK A SPECIFIC PRODUCT
+Every deposit taker is legally required to publish a list of its own DCS-protected products on its own website. That published list is the authoritative answer for any specific product at any specific institution.
+
+The Reserve Bank's own guidance is that while most deposits are covered, there are exceptions, and that people should speak with their deposit taker if they are unsure whether their money is protected.
+
+LIMITS ON WHAT CAN BE SAID
+Never confirm or deny that a specific named product at a specific named institution is covered. Direct the person to their deposit taker's own published list, and to the Reserve Bank's register of deposit takers offering DCS-protected deposits.

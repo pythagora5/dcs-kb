@@ -1,0 +1,25 @@
+DOCUMENT NAME: DCS timeline and what is changing next
+AUTHORITY TIER: 1 - Official RBNZ guidance. High volatility. Always state the as-at date.
+PUBLISHER: Reserve Bank of New Zealand, Te Putea Matua
+SOURCE URL: https://www.rbnz.govt.nz/dcs/dcs-key-dates-and-documents
+LAST VERIFIED: 13 August 2026, based on an RBNZ page last updated 20 February 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+When did the scheme start. What is changing. What happens in 2028. Is the scheme finished. When are the rules final.
+
+ANSWER
+The Depositor Compensation Scheme came into effect on 1 July 2025. It is live now. Cover applies today.
+
+The wider regulatory regime around it is still being built out. This is a common source of confusion. The scheme itself is operating, but some of the supporting standards are still being written.
+
+WHAT HAS ALREADY HAPPENED
+The Deposit Takers Act 2023 received Royal Assent on 6 July 2023. The Deposit Takers Regulations 2025 were published on 28 January 2025. The DCS Transitional Standard and the DCS Product Hierarchy guidance were published in May 2025. The scheme commenced on 1 July 2025. Consultation on the exposure draft of the enduring DCS Standard opened in October 2025 and closed on 30 January 2026. Tranche 2 of the Deposit Takers Act standards consultation opened on 26 February 2026. Tranche 3 of the standards and guidance exposure drafts, along with a Crisis Preparedness package, opened on 18 June 2026.
+
+WHAT IS STILL TO COME
+Tranche 3 standards and guidance are due to be issued in 2027. The DCS Standard is scheduled to be issued in May 2027 and to commence on 1 December 2028. Crisis preparedness standards are due to be issued separately in 2028. The Deposit Takers Act is expected to be fully in force in 2028, at which point the risk-based levy extends to all deposit takers and the Single Customer View standards are expected. The final legislative backstop date for implementing the Act is July 2029.
+
+WHAT SINGLE CUSTOMER VIEW MEANS
+Single Customer View, sometimes called Single Depositor View, is a set of standards that will specify how deposit takers report an individual depositor's protected deposits to the Reserve Bank. It replaces interim estimation methods and is expected in 2028. It is intended to make compensation calculation faster and more accurate.
+
+LIMITS ON WHAT CAN BE SAID
+This is the fastest changing area of the scheme. Always give the as-at date for anything drawn from this document. If someone asks what is coming next, describe what consultation is under way and point them to consultations.rbnz.govt.nz rather than predicting an outcome. Do not state a consultation proposal as a decision.

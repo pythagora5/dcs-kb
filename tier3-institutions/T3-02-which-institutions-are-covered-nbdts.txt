@@ -1,0 +1,40 @@
+DOCUMENT NAME: Credit unions, building societies and finance companies that offer DCS-protected deposits
+AUTHORITY TIER: 1 for membership, 3 for the linked institution pages. The register is authoritative. Product level detail is not.
+PUBLISHER: Reserve Bank of New Zealand, Te Putea Matua
+SOURCE URL: https://www.rbnz.govt.nz/regulation-and-supervision/cross-sector-oversight/registers-of-entities-we-regulate/deposit-takers-that-offer-dcs-protected-deposits
+LAST VERIFIED: 13 August 2026, based on an RBNZ register last updated 20 October 2025
+
+QUESTIONS THIS DOCUMENT ANSWERS
+Is my credit union covered. Is my building society in the scheme. Are finance companies covered. Is SBS covered. Is Nelson Building Society covered. Are non-bank deposit takers protected. What is an NBDT.
+
+ANSWER
+Non-bank deposit takers, shortened to NBDTs, are credit unions, building societies and finance companies that take retail deposits. They are covered by the Depositor Compensation Scheme on exactly the same terms as banks, provided they are licensed and appear on the Reserve Bank's register. The limit is the same 100,000 dollars per depositor per deposit taker.
+
+The following non-bank deposit takers appear on the Reserve Bank's register as at 20 October 2025.
+
+Building societies:
+Heretaunga Building Society, at heretaungabuildingsociety.co.nz/invest.
+Nelson Building Society, at nbs.co.nz/about/depositor-compensation-scheme.
+Southland Building Society, also known as SBS Bank, at sbsbank.co.nz/about-us/depositor-compensation-scheme.
+Wairarapa Building Society, at wbs.net.nz/depositor-compensation-scheme.
+
+Credit unions:
+First Credit Union Incorporated, at firstcreditunion.co.nz/about/important-information.
+Police and Families Credit Union Incorporated, at policecu.org.nz/about-us/depositor-compensation-scheme.
+Unity Credit Union, at unitymoney.co.nz/about-us/depositor-compensation-scheme-2025.
+
+Finance companies and other non-bank deposit takers:
+Christian Savings Limited, at christiansavings.co.nz/depositor-compensation-scheme.
+Finance Direct Limited, at financedirect.co.nz.
+General Finance Limited, at generalfinance.co.nz/depositor-compensation-scheme.
+Gold Band Finance Limited, at goldbandfinance.nz/depositor-compensation-scheme.
+Liberty Financial Limited, at libfin.co.nz/term-deposits/depositor-compensation-scheme-dcs.
+Mutual Credit Finance Limited, at mcf.co.nz/dcs.
+Welcome Limited, at welcome.co.nz/invest/dcs.
+Xceda Finance Limited, at xceda.co.nz/deposit-compensation-scheme.
+
+IMPORTANT CAVEAT FROM THE RESERVE BANK
+Not all deposits offered by these deposit takers are necessarily eligible. People should speak with their deposit taker if unsure. All deposit takers must publish a list of their DCS-protected deposits on their own website.
+
+LIMITS ON WHAT CAN BE SAID
+The same rules apply as for banks. State membership of the register. Never confirm a specific product. Never comment on the financial health of any institution, and never imply that a non-bank deposit taker is riskier than a bank.

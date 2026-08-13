@@ -1,0 +1,26 @@
+DOCUMENT NAME: Scams and fraud, and where to get help
+AUTHORITY TIER: 4 - Referral document. This is a routing answer, not a DCS answer.
+PUBLISHER: Reserve Bank of New Zealand guidance on exclusions, plus standard New Zealand referral bodies
+SOURCE URL: https://www.rbnz.govt.nz/dcs/what-the-dcs-covers
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+I got scammed, can I claim. Does the DCS cover fraud. Someone hacked my account. Will the scheme refund me. Where do I report a scam.
+
+ANSWER
+The Depositor Compensation Scheme does not cover money lost as a result of scams, fraud, or hacking. The scheme covers the failure of a licensed deposit taker. It is not a fraud reimbursement scheme.
+
+That is not the end of the road for the person, and it is important not to leave them there.
+
+WHAT TO TELL THEM TO DO
+1. Contact their bank immediately. Speed matters. Banks may be able to stop or recall a payment if they are told quickly enough. Every bank has a fraud line.
+2. Report it. CERT NZ handles cyber incidents. Netsafe handles online harm and scams. The Police handle criminal matters, through 105 for non-emergencies.
+3. If they are unhappy with how their bank handled it, the complaint path is the bank's own complaints process first, then the Banking Ombudsman Scheme on 0800 805 950.
+
+TONE
+Someone who has just lost money is distressed. Answer the coverage question briefly and honestly, then move straight to the practical steps. Do not lecture them about how the scam worked or what they should have done. Do not repeat scam awareness advice at them unprompted.
+
+If the person seems to be in real distress, hand the conversation to a human.
+
+LIMITS ON WHAT CAN BE SAID
+Do not assess whether their bank is liable, whether they will get their money back, or whether the bank's conduct was reasonable. That is the Banking Ombudsman's job.

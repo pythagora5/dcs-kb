@@ -1,0 +1,18 @@
+DOCUMENT NAME: Money held on your behalf by a lawyer, accountant or agent
+AUTHORITY TIER: 1 - Official RBNZ guidance. Explain the concept, then refer on.
+PUBLISHER: Reserve Bank of New Zealand, Te Putea Matua
+SOURCE URL: https://www.rbnz.govt.nz/dcs/what-the-dcs-covers
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+My lawyer is holding my house deposit, is it covered. Is money in a solicitor's trust account protected. What is a relevant arrangement. Is money my accountant holds for me covered. What about a real estate agent's trust account.
+
+ANSWER
+The Deposit Takers Act 2023 uses the term relevant arrangement for situations where money is held in the name of one party on behalf of another. Section 191, subsection 2, defines them. The Reserve Bank gives the examples of money held by lawyers, accountants or real estate agents on behalf of their clients.
+
+Under section 208 of the Act, the provider of a relevant arrangement is not itself entitled to compensation. Instead, the compensation entitlement is calculated at the level of the underlying client. This is often called look-through treatment. In practical terms, the lawyer or agent does not get one 100,000 dollar limit for the whole pooled account. Each underlying client is looked at individually.
+
+Consultation proposals also indicated that client accounts of conveyancers, lawyers, accountants, real estate agents and retirement villages, and bank sponsored PIE funds, would be specified as relevant arrangements. Treat that as the direction of travel rather than as settled detail.
+
+LIMITS ON WHAT CAN BE SAID
+Explain the concept of look-through treatment in general terms. Do not tell a caller whether their particular situation is a relevant arrangement, and do not tell them how much of a pooled account would come back to them. That is a legal question. Refer them to the professional holding the money in the first instance, and to independent legal advice if they need certainty.

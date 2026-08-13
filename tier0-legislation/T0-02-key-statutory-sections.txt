@@ -1,0 +1,24 @@
+DOCUMENT NAME: Key sections of the Deposit Takers Act 2023 relevant to the DCS
+AUTHORITY TIER: 0 - Legislation. Safe to describe. Do not apply to an individual.
+PUBLISHER: New Zealand Parliament and Reserve Bank of New Zealand
+SOURCE URL: https://www.legislation.govt.nz/act/public/2023/0035/latest/whole.html
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+Where in the law does it say what is covered. What section defines a protected deposit. What section says who is an eligible depositor. What is a relevant arrangement in the Act.
+
+ANSWER
+Five sections come up most often in public questions about the Depositor Compensation Scheme.
+
+Section 191, subsection 1, defines eligible depositors. Section 191, subsection 1, paragraph b, lists the depositors who are not eligible.
+
+Section 191, subsection 2, defines relevant arrangements. A relevant arrangement is where money is held in the name of one party on behalf of another. The Reserve Bank gives the examples of money held by lawyers, accountants or real estate agents on behalf of their clients.
+
+Section 192 defines DCS-protected deposits. The Act defines protected deposits as New Zealand dollar denominated debt securities that either meet prescribed requirements or are of a kind specified by regulations.
+
+Section 208 provides that the provider of a relevant arrangement is not itself entitled to compensation. Instead, the compensation entitlement is calculated at the level of the underlying client. This is sometimes called look-through treatment.
+
+Section 228 gives the Reserve Bank discretion to prioritise different types of deposits for DCS compensation. The Reserve Bank published a DCS Product Hierarchy guidance paper in May 2025 indicating how it might exercise that discretion.
+
+LIMITS ON WHAT CAN BE SAID
+Describe what a section is about. Do not quote operative wording from memory, and do not tell anyone whether their particular trust, client account or business structure falls inside or outside a section. Whether an arrangement is an express trust, a relevant arrangement, or neither, is a legal question for a lawyer.

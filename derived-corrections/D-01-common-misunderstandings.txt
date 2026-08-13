@@ -1,0 +1,59 @@
+DOCUMENT NAME: Common misunderstandings about the DCS, and the correct position
+AUTHORITY TIER: Derived from official RBNZ guidance. Safe to answer from.
+PUBLISHER: Corrections drawn from Reserve Bank of New Zealand published guidance
+SOURCE URL: https://www.rbnz.govt.nz/dcs
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+Is that right. I heard that. My friend told me. Someone said. Is it true that. Common myths about the scheme.
+
+ANSWER
+Each of the following is a widely held belief that is wrong, followed by the correct position.
+
+Belief: the limit is 100,000 dollars per account.
+Correct: the limit is 100,000 dollars per depositor per deposit taker. All your protected accounts at one institution are added together first.
+
+Belief: you have to sign up or register for the scheme.
+Correct: coverage is automatic. There is nothing to apply for and nothing to pay.
+
+Belief: a joint account gets 100,000 dollars in total.
+Correct: the joint balance is split equally between the account holders, and each holder is covered up to 100,000 dollars including anything else they hold at that institution.
+
+Belief: KiwiSaver is covered.
+Correct: it is not. KiwiSaver and other superannuation schemes that are managed investment schemes are excluded.
+
+Belief: foreign currency accounts are covered.
+Correct: they are not. The scheme covers New Zealand dollar denominated deposits.
+
+Belief: the scheme will refund money lost to a scam.
+Correct: it will not. Scams, fraud and hacking are excluded. The scheme covers deposit taker failure.
+
+Belief: money in a payment app or e-wallet is protected because the app banks with a big bank.
+Correct: it depends entirely on that provider's specific trust arrangement, arrangements differ between providers, and the Reserve Bank has published that it cannot advise on individual providers.
+
+Belief: only banks are covered.
+Correct: licensed non-bank deposit takers, meaning credit unions, building societies and finance companies, are covered on the same terms if they appear on the Reserve Bank's register.
+
+Belief: businesses are not covered.
+Correct: the scheme covers individuals, businesses and trusts. A limited liability company is a separate customer. A sole trader's business and personal money at the same institution is one depositor.
+
+Belief: taxpayers are paying for this.
+Correct: it is funded by levies on deposit takers. A Crown backstop exists but any Crown money is recovered from industry over time.
+
+Belief: I will be paid by cheque.
+Correct: payment is made into an alternate account you nominate at a different deposit taker. Reserve Bank guidance expressly notes that payment is not made by cheque.
+
+Belief: payout is instant.
+Correct: the Reserve Bank says it will work as quickly as possible but that it could take time, especially in complex cases. No timeframe has been published.
+
+Belief: the New Zealand limit is the same as Australia's.
+Correct: Australia's limit is 250,000 Australian dollars. New Zealand's is 100,000 New Zealand dollars.
+
+Belief: every product at a covered institution is covered.
+Correct: not all deposits offered by a listed deposit taker are eligible. Each institution must publish its own list.
+
+Belief: a child's account always has its own 100,000 dollars.
+Correct: it does if the account is in the child's own name. If not, it is treated as belonging to a single depositor together with whoever's name it is in.
+
+Belief: if a big bank failed the Government would cover everything anyway.
+Correct: this is not the Reserve Bank's stated position and it is not in the Deposit Takers Act. The statutory position is 100,000 dollars per depositor per deposit taker. Do not engage with this belief beyond restating the statutory position.

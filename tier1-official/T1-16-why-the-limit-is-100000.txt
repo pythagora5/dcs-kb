@@ -1,0 +1,26 @@
+DOCUMENT NAME: Why the DCS limit is 100,000 dollars, and how it compares to Australia
+AUTHORITY TIER: 1 - Official RBNZ guidance. Primary answer source. Do not speculate about future changes.
+PUBLISHER: Reserve Bank of New Zealand, Te Putea Matua
+SOURCE URL: https://www.rbnz.govt.nz/regulation-and-supervision/deposit-takers-act/dta-questions-and-answers
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+Why is it only 100,000. Why does Australia have 250,000 and we only get 100,000. How was the limit decided. Will the limit go up. Is 100,000 enough.
+
+ANSWER
+The Reserve Bank has published its rationale for the limit.
+
+During public consultation, the originally proposed limit was 50,000 dollars. Feedback was that this was too low. Small deposit takers, including small banks, credit unions, building societies and finance companies, submitted that a low limit posed a threat to their stability and liquidity, because it could prompt depositors to shift uninsured funds, meaning amounts above the limit, to large banks on a perception that large banks were more stable.
+
+Raising the limit to 100,000 dollars was said to address those concerns by providing greater coverage for New Zealand depositors, supporting public confidence, and enhancing the credibility of resolution tools.
+
+THE AUSTRALIAN COMPARISON
+Australia's Financial Claims Scheme limit is 250,000 Australian dollars. Some stakeholders during consultation supported a New Zealand limit closer to that.
+
+The Reserve Bank's published view is that a limit of that size would be less consistent with the rationale of the Depositor Compensation Scheme, which is to protect ordinary New Zealand depositors. Its reasoning is that only a small percentage of depositors have deposits over 100,000 dollars.
+
+HISTORICAL CONTEXT
+When Cabinet finalised the 100,000 dollar figure in April 2021, doubling the earlier 50,000 dollar proposal, then Minister of Finance Grant Robertson said the scheme would fully protect 93 percent of depositors.
+
+LIMITS ON WHAT CAN BE SAID
+Answer this factually. Do not offer a view on whether the limit should be higher or lower, and do not speculate about whether it will be raised in future. If asked whether it will change, say that the limit is set by legislation and that any change would be a matter for Government, and point to rbnz.govt.nz/dcs for current settings.

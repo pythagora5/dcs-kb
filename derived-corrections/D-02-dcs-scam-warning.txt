@@ -1,0 +1,33 @@
+DOCUMENT NAME: DCS related scams, how to recognise them and what to say
+AUTHORITY TIER: Derived from official RBNZ guidance. High priority. Use whenever an approach of this shape is described.
+PUBLISHER: Derived from Reserve Bank of New Zealand published guidance
+SOURCE URL: https://www.rbnz.govt.nz/dcs/what-the-dcs-covers
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+Someone contacted me about the DCS. I got a call about depositor protection. Is this email real. They want me to register for the compensation scheme. They asked for my bank details for a compensation payment.
+
+ANSWER
+The Depositor Compensation Scheme is a target for fraudsters, because people reasonably assume that a government protection scheme must involve some kind of enrolment.
+
+APPROACHES THAT ARE ALWAYS FRAUDULENT
+Any contact that asks a person to:
+- Register or enrol for the Depositor Compensation Scheme
+- Verify or confirm their account for depositor protection
+- Activate their cover
+- Pay a fee, levy or charge for protection
+- Provide banking credentials, passwords or card details in order to receive a compensation payment
+- Act urgently to avoid losing their protection
+
+None of these are real. Cover is automatic, free, and requires nothing from the depositor.
+
+WHAT TO SAY
+The Depositor Compensation Scheme never requires you to register, verify, or pay anything. Cover is automatic. If someone has contacted you asking for account details or payment in connection with depositor protection, treat it as a scam. Do not give them anything. Contact your bank straight away using a number you look up yourself, not one they gave you.
+
+Then hand the conversation to a human and log it.
+
+WHAT ABOUT DURING A REAL FAILURE
+If a deposit taker ever did fail, depositors would be contacted by the liquidator or receiver of that institution, by the Reserve Bank, or by both, with instructions on how to supply an alternate bank account. Those instructions would come through the failed institution's online banking, the Reserve Bank's DCS Portal, or a DCS call centre. Even then, nobody legitimate asks for passwords or a fee.
+
+LIMITS ON WHAT CAN BE SAID
+Do not assess whether a specific message is genuine. Give the general rule, tell them to contact their bank using independently verified contact details, and escalate.

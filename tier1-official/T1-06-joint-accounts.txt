@@ -1,0 +1,30 @@
+DOCUMENT NAME: How joint accounts are treated under the DCS
+AUTHORITY TIER: 1 - Official RBNZ guidance. Primary answer source.
+PUBLISHER: Reserve Bank of New Zealand, Te Putea Matua
+SOURCE URL: https://www.rbnz.govt.nz/dcs/how-much-money-does-dcs-protect
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+How do joint accounts work. My partner and I have a joint account. Do we get 100,000 each or 100,000 between us. How is a joint term deposit split. Do couples get 200,000.
+
+ANSWER
+A joint account balance is split equally between the account holders. Each person's share is then added to whatever else that person holds at the same deposit taker. Each person is then covered up to 100,000 dollars in total.
+
+So two people holding a joint account together effectively have 200,000 dollars of cover between them at that institution, provided neither of them holds anything else there.
+
+WORKED EXAMPLE, JOINT BALANCE UNDER THE LIMIT
+Rashmi and Aiden have been saving for retirement. They have 20,000 dollars in a joint savings account with Building Society B. Rashmi also has 550 dollars in a transaction account there. Aiden also has 8,000 dollars in a savings account there.
+
+Rashmi would be compensated 10,550 dollars. That is her own 550 dollars plus half of the 20,000 dollar joint balance.
+
+Aiden would be compensated 18,000 dollars. That is his own 8,000 dollars plus half of the 20,000 dollar joint balance.
+
+WORKED EXAMPLE, JOINT BALANCE OVER THE LIMIT
+Maia and Kev have 200,000 dollars in a joint term deposit with Building Society F. Neither has any other account there.
+
+Maia would be compensated 100,000 dollars, being half of 200,000 dollars. Kev would also be compensated 100,000 dollars. The whole 200,000 dollars is covered between them.
+
+If the joint balance had been 250,000 dollars, each half would be 125,000 dollars, so each person would be capped at 100,000 dollars and 50,000 dollars in total would be uncovered.
+
+LIMITS ON WHAT CAN BE SAID
+Explain the splitting rule and use these published examples. Do not run the calculation on a caller's actual joint balances, and do not suggest they restructure accounts. That is financial advice.

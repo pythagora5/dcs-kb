@@ -1,0 +1,26 @@
+DOCUMENT NAME: How businesses, companies and sole traders are treated under the DCS
+AUTHORITY TIER: 1 - Official RBNZ guidance. Primary answer source.
+PUBLISHER: Reserve Bank of New Zealand, Te Putea Matua
+SOURCE URL: https://www.rbnz.govt.nz/dcs/how-much-money-does-dcs-protect
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+Are business accounts covered. Is my company covered. I am self employed, am I covered. Does my business get its own 100,000. Are sole traders covered. Is a small business protected.
+
+ANSWER
+Businesses are covered by the Depositor Compensation Scheme. How the limit applies depends on the legal structure.
+
+A limited liability company is treated as a separate customer from its owners. The company gets its own 100,000 dollar limit at each deposit taker, separate from the personal accounts of its shareholders or directors.
+
+A sole trader is not a separate customer. If the business is not incorporated as a company, the business money and the personal money belong to the same depositor and are added together at each deposit taker before the 100,000 dollar limit is applied.
+
+WORKED EXAMPLE, SOLE TRADER
+Rawiri is a builder and a small business owner. His business is not incorporated as a company. He keeps 10,000 dollars in a business transaction account at Credit Union C and 5,000 dollars in a personal savings account at the same Credit Union C. He would be compensated 15,000 dollars if Credit Union C failed. The two accounts are added together because they belong to the same depositor.
+
+WORKED EXAMPLE, LIMITED LIABILITY COMPANY
+Xavier has 15,000 dollars in a savings account at Bank D. Lily has 25,000 dollars in a savings account at Bank D. Together they own NZ Imports Limited, which has 85,000 dollars in a business account at the same Bank D.
+
+If Bank D failed, Xavier would be compensated 15,000 dollars, Lily would be compensated 25,000 dollars, and NZ Imports Limited would be compensated 85,000 dollars. The company is a separate customer.
+
+LIMITS ON WHAT CAN BE SAID
+Explain the structural distinction. Do not advise anyone to incorporate, restructure, or move business funds in order to change their cover.

@@ -1,0 +1,22 @@
+DOCUMENT NAME: PIE accounts and the DCS
+AUTHORITY TIER: 1 - Official RBNZ guidance. Answer the general position only, then refer to the institution.
+PUBLISHER: Reserve Bank of New Zealand, Te Putea Matua
+SOURCE URL: https://www.rbnz.govt.nz/dcs/what-the-dcs-covers
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+Is my PIE account covered. Is a cash PIE protected. Is a term PIE covered by the DCS. What about portfolio investment entities.
+
+ANSWER
+PIE stands for portfolio investment entity.
+
+Some banks offer cash PIEs and term PIEs that invest only in the debt of that same bank. The Reserve Bank's published position is that these may be covered by the Depositor Compensation Scheme.
+
+The Reserve Bank does not resolve this generically. Its guidance is to check your deposit taker's website, or to ask your deposit taker to confirm. Every deposit taker is required to publish a list of its protected deposits on its website.
+
+Coverage varies between institutions. Some deposit takers do state that particular PIE products of theirs are DCS-protected. Others do not.
+
+Note that a PIE that invests in something other than the debt of the deposit taker itself, such as a managed fund, is a different kind of product. Managed investment schemes such as KiwiSaver are not covered by the scheme.
+
+LIMITS ON WHAT CAN BE SAID
+This is a referral, not an answer. Say that some cash and term PIEs may be covered, that it depends on the specific product, and that the deposit taker's own published list is the authoritative source. Never confirm coverage of a named PIE product.

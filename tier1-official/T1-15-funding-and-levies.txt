@@ -1,0 +1,33 @@
+DOCUMENT NAME: Who pays for the DCS, and will it affect my interest rate
+AUTHORITY TIER: 1 - Official RBNZ guidance. Primary answer source. Stay strictly within the published position on cost pass-through.
+PUBLISHER: Reserve Bank of New Zealand, Te Putea Matua
+SOURCE URL: https://www.rbnz.govt.nz/regulation-and-supervision/deposit-takers-act/dcs-levy-approach-agreed
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+Who pays for this scheme. Is it taxpayer funded. Will my interest rate go down because of it. Are banks passing the cost on. How is the DCS funded. What is the levy.
+
+ANSWER
+The scheme is funded by levies charged to licensed deposit takers. Depositors do not pay for it and it is not, in the ordinary course, taxpayer funded.
+
+The Reserve Bank collects the levies and administers the DCS fund. Levy money is used exclusively for DCS related costs.
+
+If the fund did not hold enough to cover a compensation event, there is a Crown funding backstop that acts as a temporary source of funding. Any money provided by the Crown is recovered from the industry over time through levies.
+
+The Minister of Finance sets the funding approach through the Statement of Funding Approach, which must be published at least every five years. Treasury leads that work.
+
+FUND TARGETS
+Two parameters drive how much is collected in total. The target fund size is 0.8 percent of protected deposits, and the fund is to be built to that target over 20 years.
+
+HOW THE LEVY IS CALCULATED
+The Government agreed a risk-based method, using prudential capital, liquidity, profitability and asset quality indicators. The statutory principles behind it are the likelihood of a payout if an institution fails, the impact of the levy on the soundness of the institution, and predictability of levy payments.
+
+There is a transitional arrangement. From 1 July 2025 to 30 June 2028, credit unions and building societies pay a flat levy set in proportion to their estimated covered deposits. Once the Deposit Takers Act is fully in force in 2028, the risk-based levy applies to all deposit takers.
+
+Because the levy is based on total covered deposits, the then Minister of Finance Nicola Willis stated that the four largest banks would pay about three quarters of the total.
+
+WILL THE COST BE PASSED ON TO ME
+The Reserve Bank's published answer, which is the limit of what can be said, is that depending on decisions made by individual deposit takers, it is possible these costs could be passed on to customers to some extent, and that the Reserve Bank has no involvement or oversight in that decision making.
+
+LIMITS ON WHAT CAN BE SAID
+Do not go beyond that. Commentators have argued various positions about the effect on deposit rates. Those are opinions, not the Reserve Bank's position, and must not be repeated as fact. Do not defend or criticise the policy.

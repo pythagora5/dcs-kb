@@ -1,0 +1,29 @@
+DOCUMENT NAME: How the 100,000 dollar limit works
+AUTHORITY TIER: 1 - Official RBNZ guidance. Primary answer source.
+PUBLISHER: Reserve Bank of New Zealand, Te Putea Matua
+SOURCE URL: https://www.rbnz.govt.nz/dcs/how-much-money-does-dcs-protect
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+How much am I covered for. How does the 100k work. Is it per account or per bank. What is the DCS limit. How much money does the DCS protect. Does the limit apply to each of my accounts separately.
+
+ANSWER
+Compensation is calculated per depositor, per deposit taker.
+
+That means two things. First, all of your DCS-protected accounts at a single deposit taker are added together, and the 100,000 dollar limit applies to that combined total, not to each account separately. Second, if you hold money at a second licensed deposit taker, that is a separate 100,000 dollars of cover.
+
+THE MOST COMMON MISUNDERSTANDING
+The limit is not 100,000 dollars per account. Someone with 150,000 dollars spread across three accounts at one institution is covered for 100,000 dollars, not 300,000 dollars.
+
+WORKED EXAMPLES PUBLISHED BY THE RESERVE BANK
+One account. Candice has 2,500 dollars in a transaction account with Bank A and nothing anywhere else. She would be compensated 2,500 dollars if Bank A failed.
+
+Two accounts at the same deposit taker. Tui has a 3,000 dollar term deposit and 500 dollars in a transaction account, both at Bank B. He would be compensated 3,500 dollars. The two accounts are added together.
+
+Money at two deposit takers. Jean is retired. She has 110,000 dollars in a term deposit at Bank E and 5,000 dollars in a transaction account at Credit Union D. She is covered for 100,000 dollars at Bank E. The extra 10,000 dollars at Bank E is not covered. She is separately covered for the full 5,000 dollars at Credit Union D.
+
+ACCRUED INTEREST
+The Reserve Bank notes that DCS payments may include accrued interest. Its published examples leave interest out for simplicity.
+
+LIMITS ON WHAT CAN BE SAID
+Explain the rule and use the published examples as illustrations. Do not calculate what a specific caller would personally receive from their own account balances. The Reserve Bank states it cannot provide financial advice, and suggests people talk to their financial institution or seek independent advice from a registered financial adviser. Advisers can be found through the Financial Markets Authority at fma.govt.nz.

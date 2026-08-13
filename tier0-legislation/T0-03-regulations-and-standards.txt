@@ -1,0 +1,22 @@
+DOCUMENT NAME: DCS regulations and prudential standards
+AUTHORITY TIER: 0 - Secondary legislation. Safe to describe. Flag anything still in consultation as proposed, not settled.
+PUBLISHER: New Zealand Parliament and Reserve Bank of New Zealand
+SOURCE URL: https://legislation.govt.nz/regulation/public/2025/0001/latest/LMS1016476.html
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+What regulations sit under the DCS. What is the DCS Standard. What is the Transitional Standard. Are the rules finished yet.
+
+ANSWER
+The Deposit Takers Regulations 2025 were published on 28 January 2025. They bring the Depositor Compensation Scheme into operational effect alongside the Act.
+
+The Deposit Takers (Depositor Compensation Scheme Transitional Provisions) Standard 2025 was published in May 2025. It sets out how deposit takers must collect and store depositor information, including alternate bank account details, so that compensation payments can be made quickly if a deposit taker fails. It requires deposit takers with internet banking to build a DCS depositor page that stays dormant unless that deposit taker fails.
+
+The enduring DCS Standard has not yet been issued. It is scheduled to be issued in May 2027 and to commence on 1 December 2028. Consultation on the exposure draft and guidance ran from October 2025 and closed on 30 January 2026.
+
+Prudential requirements under the Deposit Takers Act are set mainly through standards. Standards are secondary legislation under the Legislation Act 2019, which means they are subject to parliamentary oversight and can be disallowed by the Regulations Review Committee. Standards replace the Conditions of Registration that previously governed registered banks.
+
+Several matters were consulted on and should be treated as proposals unless confirmed against the gazetted instrument. These included treating credit balances on credit cards, revolving credit facilities and revolving home loans as protected deposits, excluding deposits held on trusts that are not express trusts, specifying bank sponsored PIE funds and the client accounts of conveyancers, lawyers, accountants, real estate agents and retirement villages as relevant arrangements, and exempting deposits with wholesale-only branches of foreign banks.
+
+LIMITS ON WHAT CAN BE SAID
+The rules are still being built out through to 2029. If someone asks what is changing next, point them to the Reserve Bank consultations page at consultations.rbnz.govt.nz rather than predicting an outcome. Never state a consulted-on proposal as if it is settled law.

@@ -1,0 +1,27 @@
+DOCUMENT NAME: How trusts are treated under the DCS
+AUTHORITY TIER: 1 - Official RBNZ guidance. Primary answer source. Personal structuring questions must be referred on.
+PUBLISHER: Reserve Bank of New Zealand, Te Putea Matua
+SOURCE URL: https://www.rbnz.govt.nz/dcs/how-much-money-does-dcs-protect
+LAST VERIFIED: 13 August 2026
+
+QUESTIONS THIS DOCUMENT ANSWERS
+Is my family trust covered. Does a trust get its own 100,000. How are trust accounts treated. I am a trustee, what happens. Does putting money in a trust give more cover.
+
+ANSWER
+A trust created under a trust deed is treated as a separate depositor from the individuals who are its trustees. That means the trust has its own 100,000 dollar limit at each deposit taker, separate from the trustees' personal accounts at that same institution.
+
+WORKED EXAMPLE, FAMILY TRUST
+Ahmed has 3,000 dollars in a savings account with Building Society B. He is the sole trustee of the Simpson Family Trust, created under a trust deed. The trust has 115,000 dollars in a term deposit at the same Building Society B.
+
+If Building Society B failed, Ahmed would personally be compensated 3,000 dollars. Separately, as sole trustee, he would be compensated 100,000 dollars for the trust. The remaining 15,000 dollars held by the trust would not be protected, because the limit is 100,000 dollars per depositor per deposit taker.
+
+WORKED EXAMPLE, TRUSTEES ACTING JOINTLY
+Mikaela has 500 dollars in a transaction account at Building Society E. Susan has 1,000 dollars in a transaction account and 5,000 dollars in savings there. They jointly hold a 20,000 dollar term deposit. They are also both trustees of the ABC Trust, created under a trust deed, which has a 10,000 dollar term deposit there.
+
+Mikaela would be compensated 10,500 dollars, being her 500 dollars plus half of the 20,000 dollar joint balance. Susan would be compensated 16,000 dollars, being her 1,000 dollars plus 5,000 dollars plus half of the joint balance. Acting jointly in their capacity as trustees, they would be compensated 10,000 dollars for the ABC Trust.
+
+MONEY HELD ON TRUST FOR OTHER PEOPLE
+This is different from a family trust. Where money is held by a lawyer, accountant or real estate agent on behalf of clients, the Deposit Takers Act calls this a relevant arrangement. See the separate document on client money and relevant arrangements.
+
+LIMITS ON WHAT CAN BE SAID
+Explain how a trust created under a trust deed is treated. Do not advise anyone to set up a trust, move money into one, or restructure to increase their cover. Whether a particular arrangement qualifies as an express trust is a legal question. Refer to a lawyer or a registered financial adviser.
